@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Paleta y tipografía del TrackFlow Design System (docs/design/TRACKFLOW_DESIGN_SYSTEM.md). */
+@theme inline {
+  --color-midnight: #071422;
+  --color-deep-ocean: #10283e;
+  --color-signal: #1d67f2;
+  --color-flow: #62e3df;
+  --color-cloud: #f3f6f8;
+  --color-steel: #9eb3c5;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+}
+
+body {
+  background: var(--color-cloud);
+  color: var(--color-midnight);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
