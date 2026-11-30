@@ -2,6 +2,8 @@
 
 Herramienta interna del equipo de **People & Talent de TrackFlow** para seguir la campaña de selección activa: ver todas las candidaturas de un vistazo, filtrarlas, abrir la ficha de cada una, moverlas por el proceso y dejar notas internas, sin hojas de cálculo ni hilos de correo.
 
+**Demo en vivo:** https://talent-pipeline-tracker-luiscroes.vercel.app
+
 Hecha con **Next.js 16 (App Router), React 19, TypeScript y Tailwind CSS v4**, sin librerías de estado externas. Los datos vienen de la API REST del tracker (`https://playground.4geeks.com/tracker/api/v1`, documentación en `/docs`).
 
 ## Funcionalidades
