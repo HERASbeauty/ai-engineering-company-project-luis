@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-type PageId = "overview" | "orders" | "warehouses" | "carriers" | "returns";
+type PageId = "overview" | "orders" | "warehouses" | "carriers" | "returns" | "incidents";
 type PageLink = { id: PageId; label: string; icon: string };
 
 type AppShellProps = {
