@@ -10,13 +10,14 @@ import {
 } from "./data/demoData";
 import { AppShell } from "./components/AppShell";
 import { DemoBanner } from "./components/DemoBanner";
+import { IncidentAnalysisPage } from "./components/IncidentAnalysisPage";
 import { EmptyState } from "./components/EmptyState";
 import { PageHeading } from "./components/PageHeading";
 import { SearchField } from "./components/SearchField";
 import { StatCard } from "./components/StatCard";
 import { StatusBadge } from "./components/StatusBadge";
 
-type PageId = "overview" | "orders" | "warehouses" | "carriers" | "returns";
+type PageId = "overview" | "orders" | "warehouses" | "carriers" | "returns" | "incidents";
 
 const pages: { id: PageId; label: string; icon: string }[] = [
   { id: "overview", label: "Operations overview", icon: "⌂" },
@@ -24,6 +25,7 @@ const pages: { id: PageId; label: string; icon: string }[] = [
   { id: "warehouses", label: "Warehouses", icon: "▦" },
   { id: "carriers", label: "Carrier coordination", icon: "↗" },
   { id: "returns", label: "Returns", icon: "↩" },
+  { id: "incidents", label: "Incident analysis", icon: "⚑" },
 ];
 
 function formatDate(date: string) {
@@ -425,13 +427,14 @@ function App() {
       onNavigate={setActivePage}
       pageTitle={getTitle(activePage)}
     >
-      <DemoBanner />
+      {activePage !== "incidents" && <DemoBanner />}
       <div className="page-content">
         {activePage === "overview" && <OverviewPage onNavigate={setActivePage} />}
         {activePage === "orders" && <OrdersPage />}
         {activePage === "warehouses" && <WarehousesPage />}
         {activePage === "carriers" && <CarrierPage />}
         {activePage === "returns" && <ReturnsPage />}
+        {activePage === "incidents" && <IncidentAnalysisPage />}
       </div>
     </AppShell>
   );
